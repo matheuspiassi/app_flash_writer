@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Atualizador ESP32</title>
+  <rect id="fundo" width="1024" height="1024" fill="#00695C"/>
+  <g id="chip" transform="translate(512 512) scale(1.28) translate(-512 -532)">
+  <g id="pinos" fill="#FFD180">
+    <rect x="276" y="398" width="56" height="34" rx="10"/>
+    <rect x="276" y="460" width="56" height="34" rx="10"/>
+    <rect x="276" y="522" width="56" height="34" rx="10"/>
+    <rect x="276" y="584" width="56" height="34" rx="10"/>
+    <rect x="276" y="646" width="56" height="34" rx="10"/>
+    <rect x="276" y="708" width="56" height="34" rx="10"/>
+    <rect x="692" y="398" width="56" height="34" rx="10"/>
+    <rect x="692" y="460" width="56" height="34" rx="10"/>
+    <rect x="692" y="522" width="56" height="34" rx="10"/>
+    <rect x="692" y="584" width="56" height="34" rx="10"/>
+    <rect x="692" y="646" width="56" height="34" rx="10"/>
+    <rect x="692" y="708" width="56" height="34" rx="10"/>
+    <rect x="340" y="764" width="34" height="56" rx="10"/>
+    <rect x="402" y="764" width="34" height="56" rx="10"/>
+    <rect x="464" y="764" width="34" height="56" rx="10"/>
+    <rect x="526" y="764" width="34" height="56" rx="10"/>
+    <rect x="588" y="764" width="34" height="56" rx="10"/>
+    <rect x="650" y="764" width="34" height="56" rx="10"/>
+  </g>
+  <rect id="placa" x="316" y="244" width="392" height="536" rx="32" fill="#0B2B27"/>
+  <path id="antena" d="M360 344V284H398V336H436V284H474V336H512V284H550V336H588V284H626V336H664V284" fill="none" stroke="#FFD180" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect id="blindagem" x="348" y="380" width="328" height="368" rx="24" fill="#F5F7F7"/>
+  <g id="upload" fill="none" stroke="#F57C00" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M512 616V442M432 522L512 442L592 522"/>
+    <path d="M412 624V686H612V624"/>
+  </g>
+  </g>
+</svg>
